@@ -16,7 +16,7 @@
       devShells.${system}.default = pkgs.mkShell rec {
         name = "Atelier-Magnolia";
         packages = with pkgs; [
-          sass
+          dart-sass
         ];
         shellHook = "tmux -L ${name} new-session -A -s ${name}";
       };
