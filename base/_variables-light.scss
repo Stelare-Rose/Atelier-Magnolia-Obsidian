@@ -35,6 +35,17 @@
   --ctp-text-rgb: 64, 55, 50;
   --ctp-highlight-rgb: 56, 48, 41;
 
+  --st-bg: var(--ctp-foam);
+  --st-bg-alt: var(--ctp-cream);
+  --st-surface: var(--ctp-base);
+  --st-border: var(--ctp-tea);
+  --st-ink: var(--ctp-highlight);
+  --st-ink-soft: var(--ctp-text);
+  --st-ink-dim: var(--ctp-subtext-1);
+  --st-subtext: var(--ctp-subtext-2);
+  --st-accent: var(--ctp-strawberry);
+  --st-accent-rgb: var(--ctp-strawberry-rgb);
+
   --color-base-00: var(--ctp-foam);
   --color-base-05: var(--ctp-foam);
   --color-base-10: var(--ctp-cream);
@@ -167,13 +178,9 @@
   --callout-example: var(--ctp-plum-rgb);
   --callout-quote: var(--ctp-lilac-rgb);
 
-  --graph-line: var(--ctp-tea);
   --graph-node: var(--ctp-subtext-2);
-  --graph-node-unresolved: var(--ctp-tea);
-  --graph-node-focused: var(--ctp-strawberry);
   --graph-node-tag: var(--ctp-leaf);
   --graph-node-attachment: var(--ctp-blueberry);
-  --graph-text: var(--ctp-text);
 
   --nav-item-color: var(--ctp-subtext-1);
   --nav-item-color-hover: var(--ctp-text);
@@ -184,8 +191,8 @@
   --tab-text-color: var(--ctp-subtext-2);
   --tab-text-color-focused: var(--ctp-subtext-1);
   --tab-text-color-focused-active: var(--ctp-text);
-  --titlebar-background: var(--ctp-cream);
-  --titlebar-background-focused: var(--ctp-base);
+  --titlebar-background: var(--st-bg-alt);
+  --titlebar-background-focused: var(--st-bg-alt);
   --scrollbar-thumb-bg: rgba(var(--ctp-text-rgb), 0.15);
   --scrollbar-active-thumb-bg: rgba(var(--ctp-text-rgb), 0.25);
   --scrollbar-bg: transparent;

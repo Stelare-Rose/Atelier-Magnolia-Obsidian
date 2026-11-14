@@ -1,0 +1,29 @@
+body,
+.workspace,
+.workspace-split,
+.workspace-leaf-content,
+.workspace-tab-header-container,
+.workspace-ribbon,
+.view-header,
+.view-content,
+.status-bar,
+.markdown-rendered,
+.markdown-source-view,
+.cm-scroller,
+.nav-files-container,
+.tree-item-self,
+.callout,
+.markdown-rendered pre,
+.markdown-rendered :is(th, td),
+.HyperMD-codeblock,
+.modal,
+.prompt,
+.menu {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

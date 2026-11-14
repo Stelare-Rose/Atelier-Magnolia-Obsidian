@@ -1,0 +1,50 @@
+body {
+  --list-indent: 1.75em;
+  --list-spacing: 0.15em;
+  --list-bullet-size: 0.32em;
+  --indentation-guide-color: rgba(var(--st-accent-rgb), 0.2);
+  --indentation-guide-color-active: rgba(var(--st-accent-rgb), 0.45);
+  --indentation-guide-width: 1px;
+
+  --checkbox-radius: 6px;
+  --checkbox-size: 1.05em;
+  --checkbox-marker-color: var(--st-bg);
+  --checklist-done-decoration: line-through;
+  --checklist-done-color: var(--st-subtext);
+}
+
+.markdown-rendered li > :is(ul, ol, p) {
+  margin: 0.25rem 0;
+}
+
+.markdown-rendered ol > li::marker,
+.markdown-source-view .cm-formatting-list-ol {
+  color: var(--list-marker-color);
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+.markdown-rendered .list-collapse-indicator,
+.markdown-source-view .cm-fold-indicator {
+  color: var(--st-subtext);
+}
+
+input[type="checkbox"] {
+  border: 1.5px solid var(--checkbox-border-color);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+input[type="checkbox"]:checked {
+  background-color: var(--checkbox-color);
+  border-color: var(--checkbox-color);
+}
+
+.markdown-rendered .task-list-item.is-checked,
+.markdown-source-view .HyperMD-task-line[data-task="x"],
+.markdown-source-view .HyperMD-task-line[data-task="X"] {
+  opacity: 0.7;
+}
+
+.markdown-rendered .task-list-item.is-checked {
+  text-decoration-color: rgba(var(--ctp-text-rgb), 0.35);
+}

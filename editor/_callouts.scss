@@ -1,0 +1,77 @@
+body {
+  --callout-border-width: 0px;
+  --callout-border-opacity: 0;
+  --callout-radius: 12px;
+  --callout-padding: 0.9rem 1.2rem;
+  --callout-title-padding: 0;
+  --callout-title-weight: 500;
+  --callout-title-size: 1.02em;
+  --callout-content-padding: 0.35rem 0 0;
+  --callout-blend-mode: normal;
+}
+
+.callout {
+  background-color: rgba(var(--callout-color), 0.12);
+  border: 1px dashed rgba(var(--callout-color), 0.55);
+}
+
+.callout-title {
+  font-family: var(--font-heading);
+  letter-spacing: -0.01em;
+  color: rgb(var(--callout-color));
+  filter: brightness(0.8);
+}
+
+.theme-dark .callout-title {
+  filter: none;
+}
+
+.callout-content {
+  color: var(--st-ink-soft);
+}
+
+.callout-content > :last-child {
+  margin-bottom: 0;
+}
+
+.callout-fold {
+  opacity: 0.6;
+}
+
+.callout[data-callout="quote"],
+.callout[data-callout="cite"] {
+  font-style: italic;
+}
+
+body {
+  --embed-block-shadow-hover: none;
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-callout {
+  border-radius: var(--callout-radius);
+  overflow: visible;
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-callout:hover {
+  box-shadow: none;
+  background-color: transparent;
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-callout:hover > .callout {
+  background-color: rgba(var(--callout-color), 0.16);
+  border-color: rgba(var(--callout-color), 0.8);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-callout .edit-block-button {
+  top: 0.6rem;
+  right: 0.6rem;
+  padding: 0.25rem;
+  border-radius: 999px;
+  color: rgb(var(--callout-color));
+  background-color: rgba(var(--callout-color), 0.15);
+}
+
+.markdown-source-view.mod-cm6 .cm-embed-block.cm-callout .edit-block-button:hover {
+  background-color: rgba(var(--callout-color), 0.28);
+}

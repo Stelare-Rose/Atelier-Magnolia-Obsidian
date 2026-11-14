@@ -1,0 +1,51 @@
+body {
+  --tag-color: var(--st-accent);
+  --tag-color-hover: var(--st-accent);
+  --tag-background: color-mix(in srgb, var(--st-accent) 10%, transparent);
+  --tag-background-hover: color-mix(in srgb, var(--st-accent) 18%, transparent);
+  --tag-border-width: 1px;
+  --tag-border-color: var(--st-accent);
+  --tag-border-color-hover: var(--st-accent);
+  --tag-radius: 999px;
+  --tag-padding-x: 0.75em;
+  --tag-padding-y: 0.2em;
+  --tag-size: 0.85em;
+  --tag-weight: 500;
+}
+
+.theme-light {
+  --tag-color: color-mix(in srgb, var(--st-accent) 80%, black);
+  --tag-color-hover: color-mix(in srgb, var(--st-accent) 70%, black);
+}
+
+a.tag {
+  font-family: var(--font-heading);
+  font-style: normal;
+  line-height: 1.4;
+  white-space: nowrap;
+  border: var(--tag-border-width) dashed var(--tag-border-color);
+}
+
+.markdown-source-view.mod-cm6 .cm-hashtag {
+  font-family: var(--font-heading);
+  font-style: normal;
+  font-weight: var(--tag-weight);
+  font-size: var(--tag-size);
+  color: var(--tag-color);
+  background-color: var(--tag-background);
+  border-top: 1px dashed var(--tag-border-color);
+  border-bottom: 1px dashed var(--tag-border-color);
+  padding-block: var(--tag-padding-y);
+}
+
+.markdown-source-view.mod-cm6 .cm-hashtag-begin {
+  border-left: 1px dashed var(--tag-border-color);
+  border-radius: 999px 0 0 999px;
+  padding-left: var(--tag-padding-x);
+}
+
+.markdown-source-view.mod-cm6 .cm-hashtag-end {
+  border-right: 1px dashed var(--tag-border-color);
+  border-radius: 0 999px 999px 0;
+  padding-right: var(--tag-padding-x);
+}

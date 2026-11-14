@@ -1,0 +1,102 @@
+body {
+  --st-line: var(--st-border);
+  --st-line-style: solid;
+  --st-line-width: 1px;
+  --tab-curve: 0px;
+  --tab-outline-color: var(--st-line);
+}
+
+.workspace-tab-header-container,
+.titlebar,
+.workspace-ribbon.mod-left,
+.mod-sidedock .workspace-tab-container,
+.mod-sidedock .workspace-leaf,
+.mod-sidedock .workspace-leaf-content {
+  background-color: var(--st-bg-alt);
+}
+
+.mod-sidedock .workspace-tab-container,
+.mod-sidedock .workspace-leaf,
+.mod-sidedock .workspace-leaf-content,
+.workspace-ribbon.mod-left,
+.mod-root .workspace-tab-container {
+  border-radius: 0;
+}
+
+.workspace-tab-header-container {
+  border-bottom: var(--st-line-width) var(--st-line-style) var(--st-line);
+}
+
+.workspace-ribbon.mod-left {
+  position: relative;
+}
+
+.workspace-ribbon.mod-left::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: var(--header-height);
+  border-bottom: var(--st-line-width) var(--st-line-style) var(--st-line);
+  pointer-events: none;
+}
+
+.mod-sidedock .workspace-tab-header-container {
+  padding-inline: 6px;
+}
+
+.mod-sidedock .workspace-tab-header {
+  border-radius: 999px;
+}
+
+.mod-root .workspace-tab-header.is-active {
+  border: var(--st-line-width) var(--st-line-style) var(--st-line);
+  border-bottom: none;
+  margin-bottom: calc(var(--st-line-width) * -1);
+}
+
+.mod-root .workspace-tab-header.is-active::before,
+.mod-root .workspace-tab-header.is-active::after,
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner::before,
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner::after {
+  display: none;
+}
+
+body.is-focused .workspace-tab-header-container,
+body.is-focused .titlebar,
+body.is-focused .workspace-ribbon.mod-left,
+.workspace-tabs.mod-active .workspace-tab-header-container {
+  background-color: var(--st-bg-alt);
+}
+
+.mod-root .workspace-tab-header-container {
+  align-items: flex-end;
+}
+
+.mod-root .workspace-tab-header-container-inner {
+  align-self: stretch;
+  align-items: flex-end;
+  margin-top: 6px;
+  margin-left: 0;
+  margin-bottom: calc(var(--st-line-width) * -1);
+  padding-left: 0;
+  padding-bottom: 0;
+}
+
+.mod-root .workspace-tab-header {
+  align-self: stretch;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.mod-root .workspace-tab-header.is-active {
+  margin-bottom: 0;
+  padding-bottom: var(--st-line-width);
+}
+
+.mod-root .workspace-tab-header:first-child {
+  margin-left: 0;
+}
+
+.workspace-split.mod-left-split > .workspace-leaf-resize-handle {
+  border-color: transparent;
+}

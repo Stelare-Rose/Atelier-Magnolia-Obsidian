@@ -1,0 +1,28 @@
+body:not(.native-scrollbars) ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+body:not(.native-scrollbars) ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+body:not(.native-scrollbars) ::-webkit-scrollbar-thumb {
+  background-color: var(--st-border);
+  border-radius: 999px;
+  border: none;
+  min-height: 40px;
+}
+
+body:not(.native-scrollbars) ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--st-subtext);
+}
+
+body:not(.native-scrollbars) ::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+body.native-scrollbars {
+  scrollbar-width: thin;
+  scrollbar-color: var(--st-border) transparent;
+}

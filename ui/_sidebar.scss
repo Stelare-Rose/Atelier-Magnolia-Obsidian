@@ -1,0 +1,88 @@
+body {
+  --nav-item-size: 0.92em;
+  --nav-item-padding: 5px 10px 5px 8px;
+  --nav-item-parent-padding: 5px 10px 5px 24px;
+  --nav-item-radius: 999px;
+  --nav-item-weight: 600;
+  --nav-item-weight-active: 700;
+  --nav-item-color: var(--st-ink-dim);
+  --nav-item-color-hover: var(--st-ink);
+  --nav-item-color-active: var(--st-ink);
+  --nav-item-color-selected: var(--st-ink);
+  --nav-item-background-hover: rgba(var(--ctp-text-rgb), 0.05);
+  --nav-item-background-active: rgba(var(--st-accent-rgb), 0.18);
+  --nav-item-background-selected: rgba(var(--st-accent-rgb), 0.12);
+  --nav-collapse-icon-color: var(--st-subtext);
+  --nav-collapse-icon-color-collapsed: var(--st-subtext);
+  --nav-indentation-guide-width: 1px;
+  --nav-indentation-guide-color: var(--st-border);
+  --nav-heading-color: var(--st-ink);
+  --nav-heading-weight: 500;
+}
+
+.nav-files-container {
+  padding-inline: 0.5rem;
+}
+
+.tree-item-self {
+  margin-block: 1px;
+  border-radius: var(--nav-item-radius);
+}
+
+.nav-file-title.is-active,
+.tree-item-self.is-active {
+  box-shadow: inset 0 0 0 1px rgba(var(--st-accent-rgb), 0.45);
+}
+
+.nav-file-title.is-active .nav-file-title-content,
+.tree-item-self.is-active .tree-item-inner {
+  font-weight: var(--nav-item-weight-active);
+}
+
+.nav-folder-title-content {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.tree-item-children {
+  border-inline-start-style: dashed !important;
+}
+
+.nav-file-tag {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  border-radius: 999px;
+  padding: 0 0.5em;
+  color: var(--st-accent);
+  background-color: rgba(var(--st-accent-rgb), 0.12);
+}
+
+.nav-header .nav-buttons-container .clickable-icon {
+  border-radius: 999px;
+}
+
+.nav-header .nav-buttons-container .clickable-icon.is-active {
+  color: var(--st-accent);
+  background-color: rgba(var(--st-accent-rgb), 0.15);
+}
+
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split {
+  --background-secondary: var(--st-bg-alt);
+}
+
+.search-result-file-title,
+.tree-item-flair {
+  font-family: var(--font-heading);
+}
+
+.search-result-file-match {
+  border-radius: 10px;
+}
+
+.search-result-file-matched-text {
+  background-color: rgba(var(--ctp-lemon-rgb), 0.4);
+  color: inherit;
+  border-radius: 4px;
+}

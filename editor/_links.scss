@@ -1,0 +1,26 @@
+body {
+  --link-decoration: underline;
+  --link-decoration-hover: underline;
+  --link-decoration-thickness: 1px;
+  --link-external-decoration: underline;
+  --link-color: var(--st-accent);
+  --link-color-hover: var(--st-accent);
+}
+
+.markdown-rendered a,
+.markdown-source-view .cm-hmd-internal-link,
+.markdown-source-view .cm-link,
+.markdown-source-view .cm-url {
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(var(--st-accent-rgb), 0.45);
+}
+
+.markdown-rendered a:hover,
+.markdown-source-view .cm-hmd-internal-link:hover,
+.markdown-source-view .cm-link:hover {
+  text-decoration-color: var(--st-accent);
+}
+
+.markdown-rendered .internal-link.is-unresolved {
+  text-decoration-style: dashed;
+}

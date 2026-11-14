@@ -35,14 +35,25 @@
   --ctp-text-rgb: 240, 232, 218;
   --ctp-highlight-rgb: 248, 244, 233;
 
-  --color-base-00: var(--ctp-foam);
-  --color-base-05: var(--ctp-foam);
-  --color-base-10: var(--ctp-cream);
-  --color-base-20: var(--ctp-cream);
-  --color-base-25: var(--ctp-base);
-  --color-base-30: var(--ctp-base);
-  --color-base-35: var(--ctp-tea);
-  --color-base-40: var(--ctp-tea);
+  --st-bg: var(--ctp-tea);
+  --st-bg-alt: var(--ctp-base);
+  --st-surface: var(--ctp-cream);
+  --st-border: var(--ctp-foam);
+  --st-ink: var(--ctp-highlight);
+  --st-ink-soft: var(--ctp-text);
+  --st-ink-dim: var(--ctp-subtext-1);
+  --st-subtext: var(--ctp-subtext-2);
+  --st-accent: var(--ctp-pink);
+  --st-accent-rgb: var(--ctp-pink-rgb);
+
+  --color-base-00: var(--ctp-tea);
+  --color-base-05: var(--ctp-tea);
+  --color-base-10: var(--ctp-base);
+  --color-base-20: var(--ctp-base);
+  --color-base-25: var(--ctp-cream);
+  --color-base-30: var(--ctp-cream);
+  --color-base-35: var(--ctp-foam);
+  --color-base-40: var(--ctp-foam);
   --color-base-50: var(--ctp-subtext-2);
   --color-base-60: var(--ctp-subtext-2);
   --color-base-70: var(--ctp-subtext-1);
@@ -65,23 +76,23 @@
   --color-pink: var(--ctp-pink);
   --color-pink-rgb: var(--ctp-pink-rgb);
 
-  --accent-h: 0;
-  --accent-s: 45%;
-  --accent-l: 66%;
-  --color-accent: var(--ctp-strawberry);
-  --color-accent-1: #d99595;
-  --color-accent-2: #e3a8a8;
+  --accent-h: 338;
+  --accent-s: 61%;
+  --accent-l: 82%;
+  --color-accent: var(--ctp-pink);
+  --color-accent-1: #f2c7d6;
+  --color-accent-2: #f6d5e1;
 
-  --background-primary: var(--ctp-foam);
-  --background-primary-alt: var(--ctp-cream);
-  --background-secondary: var(--ctp-cream);
-  --background-secondary-alt: var(--ctp-base);
-  --background-modifier-border: var(--ctp-base);
-  --background-modifier-border-hover: var(--ctp-tea);
-  --background-modifier-border-focus: var(--ctp-tea);
+  --background-primary: var(--ctp-tea);
+  --background-primary-alt: var(--ctp-base);
+  --background-secondary: var(--ctp-base);
+  --background-secondary-alt: var(--ctp-cream);
+  --background-modifier-border: var(--ctp-foam);
+  --background-modifier-border-hover: var(--ctp-subtext-2);
+  --background-modifier-border-focus: var(--ctp-subtext-2);
   --background-modifier-hover: rgba(var(--ctp-text-rgb), 0.08);
-  --background-modifier-active-hover: rgba(var(--ctp-strawberry-rgb), 0.15);
-  --background-modifier-form-field: var(--ctp-foam);
+  --background-modifier-active-hover: rgba(var(--ctp-pink-rgb), 0.15);
+  --background-modifier-form-field: var(--ctp-base);
   --background-modifier-error: var(--ctp-strawberry);
   --background-modifier-success: var(--ctp-leaf);
 
@@ -89,7 +100,7 @@
   --text-muted: var(--ctp-subtext-1);
   --text-faint: var(--ctp-subtext-2);
   --text-on-accent: var(--ctp-tea);
-  --text-accent: var(--ctp-strawberry);
+  --text-accent: var(--ctp-pink);
   --text-accent-hover: var(--color-accent-1);
   --text-error: var(--ctp-strawberry);
   --text-success: var(--ctp-leaf);
@@ -99,8 +110,8 @@
   --text-highlight-bg-active: rgba(var(--ctp-orange-rgb), 0.35);
 
   --interactive-normal: var(--ctp-cream);
-  --interactive-hover: var(--ctp-base);
-  --interactive-accent: var(--ctp-strawberry);
+  --interactive-hover: var(--ctp-foam);
+  --interactive-accent: var(--ctp-pink);
   --interactive-accent-hover: var(--color-accent-1);
 
   --bold-color: var(--ctp-highlight);
@@ -113,11 +124,11 @@
   --h5-color: var(--ctp-sky);
   --h6-color: var(--ctp-plum);
 
-  --link-color: var(--ctp-strawberry);
+  --link-color: var(--ctp-pink);
   --link-color-hover: var(--color-accent-1);
   --link-unresolved-color: var(--ctp-subtext-2);
   --link-unresolved-opacity: 0.8;
-  --link-unresolved-decoration-color: rgba(var(--ctp-strawberry-rgb), 0.4);
+  --link-unresolved-decoration-color: rgba(var(--ctp-pink-rgb), 0.4);
   --link-external-color: var(--ctp-blueberry);
   --link-external-color-hover: var(--ctp-grape);
 
@@ -127,7 +138,7 @@
   --tag-background-hover: rgba(var(--ctp-pink-rgb), 0.28);
   --tag-border-color: transparent;
 
-  --code-background: var(--ctp-cream);
+  --code-background: var(--ctp-base);
   --code-normal: var(--ctp-text);
   --code-comment: var(--ctp-subtext-2);
   --code-function: var(--ctp-blueberry);
@@ -142,15 +153,15 @@
 
   --blockquote-border-color: var(--ctp-lilac);
   --blockquote-background-color: transparent;
-  --hr-color: var(--ctp-base);
+  --hr-color: var(--ctp-foam);
   --checkbox-color: var(--ctp-leaf);
   --checkbox-color-hover: var(--ctp-mint);
-  --checkbox-border-color: var(--ctp-tea);
+  --checkbox-border-color: var(--ctp-foam);
   --checkbox-border-color-hover: var(--ctp-subtext-2);
   --list-marker-color: var(--ctp-lilac);
-  --list-marker-color-hover: var(--ctp-strawberry);
-  --table-border-color: var(--ctp-base);
-  --table-header-background: var(--ctp-cream);
+  --list-marker-color-hover: var(--ctp-pink);
+  --table-border-color: var(--ctp-foam);
+  --table-header-background: var(--ctp-base);
   --table-row-alt-background: rgba(var(--ctp-text-rgb), 0.02);
 
   --callout-default: var(--ctp-blueberry-rgb);
@@ -167,13 +178,9 @@
   --callout-example: var(--ctp-plum-rgb);
   --callout-quote: var(--ctp-lilac-rgb);
 
-  --graph-line: var(--ctp-tea);
   --graph-node: var(--ctp-subtext-2);
-  --graph-node-unresolved: var(--ctp-tea);
-  --graph-node-focused: var(--ctp-strawberry);
   --graph-node-tag: var(--ctp-leaf);
   --graph-node-attachment: var(--ctp-blueberry);
-  --graph-text: var(--ctp-text);
 
   --nav-item-color: var(--ctp-subtext-1);
   --nav-item-color-hover: var(--ctp-text);
@@ -184,10 +191,10 @@
   --tab-text-color: var(--ctp-subtext-2);
   --tab-text-color-focused: var(--ctp-subtext-1);
   --tab-text-color-focused-active: var(--ctp-text);
-  --titlebar-background: var(--ctp-cream);
-  --titlebar-background-focused: var(--ctp-base);
+  --titlebar-background: var(--st-bg-alt);
+  --titlebar-background-focused: var(--st-bg-alt);
   --scrollbar-thumb-bg: rgba(var(--ctp-text-rgb), 0.15);
   --scrollbar-active-thumb-bg: rgba(var(--ctp-text-rgb), 0.25);
   --scrollbar-bg: transparent;
-  --divider-color: var(--ctp-base);
+  --divider-color: var(--ctp-foam);
 }

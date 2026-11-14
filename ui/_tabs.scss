@@ -1,0 +1,81 @@
+body {
+  --tab-radius: 10px;
+  --tab-radius-active: 12px 12px 0 0;
+  --tab-curve: 8px;
+  --tab-background-active: var(--st-bg);
+  --tab-outline-color: var(--st-border);
+  --tab-outline-width: 1px;
+  --tab-divider-color: transparent;
+  --tab-container-background: var(--st-bg-alt);
+  --tab-font-size: 0.88em;
+  --tab-font-weight: 600;
+}
+
+.mod-root .workspace-tab-header-container {
+  padding-left: 0;
+}
+
+.workspace-tab-header-container-inner {
+  gap: 2px;
+}
+
+.mod-root .workspace-tab-header {
+  border-radius: var(--tab-radius-active);
+}
+
+.mod-root .workspace-tab-header:not(.is-active):hover {
+  background-color: rgba(var(--ctp-text-rgb), 0.05);
+}
+
+.mod-root .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: transparent;
+}
+
+.mod-root .workspace-tab-header.is-active {
+  background-color: var(--tab-background-active);
+  box-shadow: none;
+  border: 1px solid var(--st-border);
+  border-bottom: none;
+  margin-bottom: -1px;
+  position: relative;
+  z-index: 1;
+}
+
+.mod-root .workspace-tab-header.is-active::before,
+.mod-root .workspace-tab-header.is-active::after {
+  display: none;
+}
+
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: var(--st-ink);
+}
+
+.mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
+  color: var(--st-accent);
+}
+
+.workspace-tab-header-inner-close-button {
+  border-radius: 999px;
+}
+
+.workspace-tab-header-inner-close-button:hover {
+  background-color: rgba(var(--st-accent-rgb), 0.18);
+  color: var(--st-accent);
+}
+
+.workspace-tab-header-new-tab .clickable-icon,
+.workspace-tab-header-tab-list .clickable-icon {
+  border-radius: 999px;
+}
+
+.mod-sidedock .workspace-tab-header {
+  border-radius: 999px;
+}
+
+.mod-sidedock .workspace-tab-header.is-active {
+  background-color: rgba(var(--st-accent-rgb), 0.16);
+}
+
+.mod-sidedock .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
+  color: var(--st-accent);
+}

@@ -1,0 +1,82 @@
+body {
+  --code-background: var(--st-bg-alt);
+  --code-radius: 12px;
+  --code-size: 0.9em;
+}
+
+.markdown-rendered pre {
+  font-family: var(--font-monospace);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  padding: 1.25rem 1.5rem;
+  border-radius: 12px;
+  border: 1px solid var(--st-border);
+  background-color: var(--st-bg-alt);
+  overflow-x: auto;
+}
+
+.markdown-rendered pre code {
+  font-family: inherit;
+  font-variant-ligatures: contextual;
+  background: none;
+  padding: 0;
+}
+
+.markdown-rendered pre::-webkit-scrollbar {
+  height: 8px;
+}
+
+.markdown-rendered pre::-webkit-scrollbar-thumb {
+  background-color: var(--st-border);
+  border-radius: 999px;
+}
+
+.markdown-rendered .copy-code-button {
+  font-family: var(--font-heading);
+  border-radius: 999px;
+  background-color: var(--st-surface);
+  color: var(--st-subtext);
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
+  background-color: var(--st-bg-alt);
+  border-left: 1px solid var(--st-border);
+  border-right: 1px solid var(--st-border);
+  padding-inline: 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-begin {
+  border-top: 1px solid var(--st-border);
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  padding-top: 0.6rem;
+}
+
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-end {
+  border-bottom: 1px solid var(--st-border);
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  padding-bottom: 0.6rem;
+}
+
+.markdown-rendered :not(pre) > code,
+.markdown-source-view.mod-cm6 .cm-inline-code:not(.cm-formatting) {
+  font-family: var(--font-monospace);
+  background-color: var(--st-surface);
+  color: var(--st-ink-soft);
+  padding: 0.1em 0.35em;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+.markdown-source-view.mod-cm6 .cm-inline-code.cm-formatting {
+  background-color: var(--st-surface);
+  color: var(--st-subtext);
+}
+
+.markdown-source-view.mod-cm6 .cm-formatting-code.cm-inline-code:first-child,
+.markdown-source-view.mod-cm6 .cm-formatting-code + .cm-inline-code {
+  border-radius: 6px 0 0 6px;
+}
