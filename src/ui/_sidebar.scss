@@ -86,3 +86,9 @@ body {
   color: inherit;
   border-radius: var(--radius-sm);
 }
+.tree-item-self.has-focus,
+.nav-file-title.has-focus,
+.nav-folder-title.has-focus {
+  box-shadow: none;
+  outline: none;
+}
