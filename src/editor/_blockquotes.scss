@@ -1,8 +1,8 @@
 body {
   --blockquote-border-thickness: 3px;
-  --blockquote-border-color: var(--st-border);
+  --blockquote-border-color: var(--border-color);
   --blockquote-font-style: italic;
-  --blockquote-color: var(--st-subtext);
+  --blockquote-color: var(--text-subtle);
   --blockquote-background-color: transparent;
 }
 
@@ -12,5 +12,5 @@ body {
 }
 
 .markdown-rendered blockquote :is(strong, b) {
-  color: var(--st-ink-dim);
+  color: var(--text-muted);
 }

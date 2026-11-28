@@ -1,95 +1,95 @@
 body {
-  --st-folder-stripe-width: 3px;
-  --st-folder-stripe-style: dashed;
-  --st-folder-stripe-opacity: 0.45;
-  --st-folder-stripe-opacity-collapsed: 0.3;
-  --st-folder-margin: 4px 0 4px 6px;
-  --st-folder-guide-opacity: 0.55;
+  --folder-stripe-width: 3px;
+  --folder-stripe-style: dashed;
+  --folder-stripe-opacity: 0.45;
+  --folder-stripe-opacity-collapsed: 0.3;
+  --folder-margin: 4px 0 4px 6px;
+  --folder-guide-opacity: 0.55;
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 1 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-strawberry-rgb);
+  --folder-color: var(--strawberry);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 2 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-orange-rgb);
+  --folder-color: var(--orange);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 3 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-lemon-rgb);
+  --folder-color: var(--lemon);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 4 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-leaf-rgb);
+  --folder-color: var(--leaf);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 5 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-mint-rgb);
+  --folder-color: var(--mint);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 6 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-sky-rgb);
+  --folder-color: var(--sky);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 7 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-blueberry-rgb);
+  --folder-color: var(--blueberry);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 8 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-grape-rgb);
+  --folder-color: var(--grape);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 9 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-plum-rgb);
+  --folder-color: var(--plum);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 10 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-lavender-rgb);
+  --folder-color: var(--lavender);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 11 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-lilac-rgb);
+  --folder-color: var(--lilac);
 }
 
 .nav-files-container > div > .nav-folder:nth-child(12n + 12 of .nav-folder) {
-  --st-folder-rgb: var(--ctp-pink-rgb);
+  --folder-color: var(--pink);
 }
 
 .nav-files-container > div > .nav-folder {
   position: relative;
-  margin: var(--st-folder-margin);
+  margin: var(--folder-margin);
   border-radius: 0;
-  border-right: var(--st-folder-stripe-width) var(--st-folder-stripe-style) rgba(var(--st-folder-rgb), var(--st-folder-stripe-opacity));
+  border-right: var(--folder-stripe-width) var(--folder-stripe-style) color-mix(in oklch, var(--folder-color) calc(var(--folder-stripe-opacity) * 100%), transparent);
 }
 
 .nav-files-container > div > .nav-folder > .nav-folder-title {
-  border-radius: 999px 0 0 999px;
+  border-radius: var(--radius-full) 0 0 999px;
 }
 
 .nav-files-container > div > .nav-folder > .nav-folder-title .nav-folder-title-content {
-  color: rgb(var(--st-folder-rgb));
+  color: var(--folder-color);
 }
 
 .theme-light .nav-files-container > div > .nav-folder > .nav-folder-title .nav-folder-title-content {
-  color: color-mix(in srgb, rgb(var(--st-folder-rgb)) 75%, black);
+  color: color-mix(in srgb, var(--folder-color) 75%, black);
 }
 
 .nav-files-container > div > .nav-folder .nav-folder-collapse-indicator,
 .nav-files-container > div > .nav-folder .collapse-icon {
-  color: rgb(var(--st-folder-rgb));
+  color: var(--folder-color);
 }
 
 .nav-files-container > div > .nav-folder > .nav-folder-title:hover {
-  background-color: rgba(var(--st-folder-rgb), 0.12);
+  background-color: color-mix(in oklch, var(--folder-color) 12%, transparent);
 }
 
 .nav-files-container > div > .nav-folder .tree-item-children {
-  border-inline-start-color: rgba(var(--st-folder-rgb), var(--st-folder-guide-opacity)) !important;
+  border-inline-start-color: color-mix(in oklch, var(--folder-color) calc(var(--folder-guide-opacity) * 100%), transparent) !important;
   border-inline-start-style: solid !important;
 }
 
 .nav-files-container > div > .nav-folder.is-collapsed {
-  border-right-color: rgba(var(--st-folder-rgb), var(--st-folder-stripe-opacity-collapsed));
+  border-right-color: color-mix(in oklch, var(--folder-color) calc(var(--folder-stripe-opacity-collapsed) * 100%), transparent);
 }
 
 .nav-files-container .tree-item-children > .tree-item > .tree-item-self {
@@ -104,16 +104,16 @@ body {
 }
 
 .nav-files-container .tree-item-self.is-active {
-  background-color: color-mix(in srgb, var(--st-accent) 18%, var(--st-bg-alt));
+  background-color: color-mix(in srgb, var(--accent) 18%, var(--bg-alt));
 }
 
 .nav-files-container .tree-item-self:not(.is-active):hover {
-  background-color: color-mix(in srgb, var(--st-ink) 5%, var(--st-bg-alt));
+  background-color: color-mix(in srgb, var(--highlight) 5%, var(--bg-alt));
 }
 
 body {
-  --st-active-pill-inset-y: 3px;
-  --st-active-pill-inset-x: 4px;
+  --active-pill-inset-y: 3px;
+  --active-pill-inset-x: 4px;
 }
 
 .nav-files-container .tree-item-self.is-active,
@@ -134,17 +134,17 @@ body {
 .nav-files-container .tree-item-self:not(.is-active):hover::before {
   content: "";
   position: absolute;
-  inset: var(--st-active-pill-inset-y) var(--st-active-pill-inset-x) var(--st-active-pill-inset-y) 0;
-  border-radius: 999px;
+  inset: var(--active-pill-inset-y) var(--active-pill-inset-x) var(--active-pill-inset-y) 0;
+  border-radius: var(--radius-full);
   z-index: 0;
   pointer-events: none;
 }
 
 .nav-files-container .tree-item-self.is-active::before {
-  background-color: color-mix(in srgb, var(--st-accent) 18%, var(--st-bg-alt));
-  box-shadow: inset 0 0 0 1px rgba(var(--st-accent-rgb), 0.45);
+  background-color: color-mix(in srgb, var(--accent) 18%, var(--bg-alt));
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--accent) 45%, transparent);
 }
 
 .nav-files-container .tree-item-self:not(.is-active):hover::before {
-  background-color: color-mix(in srgb, var(--st-ink) 5%, var(--st-bg-alt));
+  background-color: color-mix(in srgb, var(--highlight) 5%, var(--bg-alt));
 }

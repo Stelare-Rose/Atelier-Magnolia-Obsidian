@@ -1,0 +1,140 @@
+body {
+  --radius-s: 6px;
+  --radius-m: var(--radius-md);
+  --radius-l: var(--radius-md);
+  --radius-xl: 20px;
+  --modal-radius: var(--radius-md);
+  --modal-border-width: 1px;
+  --modal-border-color: var(--border-color);
+  --modal-background: var(--bg);
+  --prompt-border-width: 1px;
+  --prompt-border-color: var(--border-color);
+  --shadow-s: 0 2px 8px color-mix(in oklch, var(--highlight) 6%, transparent), 0 1px 2px color-mix(in oklch, var(--highlight) 4%, transparent);
+  --shadow-l: 0 12px 36px color-mix(in oklch, var(--highlight) 12%, transparent), 0 2px 8px color-mix(in oklch, var(--highlight) 6%, transparent);
+  --popover-radius: var(--radius-md);
+  --input-radius: var(--radius-full);
+  --button-radius: var(--radius-full);
+}
+
+.theme-dark {
+  --shadow-s: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-l: 0 12px 36px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.modal-bg {
+  background-color: color-mix(in oklch, var(--highlight) 25%, transparent);
+  backdrop-filter: blur(2px);
+}
+
+.theme-dark .modal-bg {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+
+.modal,
+.prompt {
+  border-radius: var(--modal-radius);
+  box-shadow: var(--shadow-l);
+}
+
+.modal-title,
+.prompt-instructions,
+.vertical-tab-header-group-title {
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+}
+
+.vertical-tab-header-group-title {
+  color: var(--accent);
+}
+
+.vertical-tab-nav-item {
+  border-radius: var(--radius-full);
+}
+
+.vertical-tab-nav-item.is-active {
+  color: var(--highlight);
+  background-color: color-mix(in oklch, var(--accent) 18%, transparent);
+}
+
+.prompt-input-container input.prompt-input {
+  border-radius: var(--radius-full);
+}
+
+.suggestion-container,
+.menu {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-l);
+  padding: 6px;
+}
+
+.suggestion-item,
+.menu-item {
+  border-radius: var(--radius-md);
+}
+
+.suggestion-item.is-selected,
+.menu-item.selected:not(.is-disabled):not(.is-label) {
+  background-color: color-mix(in oklch, var(--accent) 16%, transparent);
+}
+
+.suggestion-highlight {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.popover.hover-popover {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-l);
+  overflow: hidden;
+}
+
+.tooltip {
+  border-radius: var(--radius-full);
+  padding: 4px 10px;
+  font-family: var(--font-interface);
+  background-color: var(--highlight);
+  color: var(--bg);
+}
+
+.notice {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg);
+  color: var(--highlight);
+  box-shadow: var(--shadow-l);
+}
+
+button:not(.clickable-icon) {
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+}
+
+button.mod-cta {
+  color: var(--text-on-accent);
+}
+
+input[type="text"],
+input[type="search"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+.dropdown {
+  border-radius: var(--radius-full);
+}
+
+textarea {
+  border-radius: var(--radius-md);
+}
+
+.checkbox-container {
+  background-color: var(--surface);
+}
+
+.checkbox-container.is-enabled {
+  background-color: var(--accent);
+}

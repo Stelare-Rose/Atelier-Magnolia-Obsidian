@@ -1,14 +1,14 @@
 body {
-  --tab-radius: 10px;
+  --tab-radius: var(--radius-md);
   --tab-radius-active: 12px 12px 0 0;
   --tab-curve: 8px;
-  --tab-background-active: var(--st-bg);
-  --tab-outline-color: var(--st-border);
+  --tab-background-active: var(--bg);
+  --tab-outline-color: var(--border-color);
   --tab-outline-width: 1px;
   --tab-divider-color: transparent;
-  --tab-container-background: var(--st-bg-alt);
+  --tab-container-background: var(--bg-alt);
   --tab-font-size: 0.88em;
-  --tab-font-weight: 600;
+  --tab-font-weight: var(--weight-semibold);
 }
 
 .mod-root .workspace-tab-header-container {
@@ -24,7 +24,7 @@ body {
 }
 
 .mod-root .workspace-tab-header:not(.is-active):hover {
-  background-color: rgba(var(--ctp-text-rgb), 0.05);
+  background-color: color-mix(in oklch, var(--text) 5%, transparent);
 }
 
 .mod-root .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
@@ -34,7 +34,7 @@ body {
 .mod-root .workspace-tab-header.is-active {
   background-color: var(--tab-background-active);
   box-shadow: none;
-  border: 1px solid var(--st-border);
+  border: 1px solid var(--border-color);
   border-bottom: none;
   margin-bottom: -1px;
   position: relative;
@@ -47,35 +47,35 @@ body {
 }
 
 .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-title {
-  color: var(--st-ink);
+  color: var(--highlight);
 }
 
 .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
-  color: var(--st-accent);
+  color: var(--accent);
 }
 
 .workspace-tab-header-inner-close-button {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .workspace-tab-header-inner-close-button:hover {
-  background-color: rgba(var(--st-accent-rgb), 0.18);
-  color: var(--st-accent);
+  background-color: color-mix(in oklch, var(--accent) 18%, transparent);
+  color: var(--accent);
 }
 
 .workspace-tab-header-new-tab .clickable-icon,
 .workspace-tab-header-tab-list .clickable-icon {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .mod-sidedock .workspace-tab-header {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .mod-sidedock .workspace-tab-header.is-active {
-  background-color: rgba(var(--st-accent-rgb), 0.16);
+  background-color: color-mix(in oklch, var(--accent) 16%, transparent);
 }
 
 .mod-sidedock .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
-  color: var(--st-accent);
+  color: var(--accent);
 }

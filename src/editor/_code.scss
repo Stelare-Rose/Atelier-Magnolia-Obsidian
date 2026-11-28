@@ -1,6 +1,6 @@
 body {
-  --code-background: var(--st-bg-alt);
-  --code-radius: 12px;
+  --code-background: var(--bg-alt);
+  --code-radius: var(--radius-md);
   --code-size: 0.9em;
 }
 
@@ -9,9 +9,9 @@ body {
   font-size: 0.9rem;
   line-height: 1.6;
   padding: 1.25rem 1.5rem;
-  border-radius: 12px;
-  border: 1px solid var(--st-border);
-  background-color: var(--st-bg-alt);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-alt);
   overflow-x: auto;
 }
 
@@ -27,35 +27,35 @@ body {
 }
 
 .markdown-rendered pre::-webkit-scrollbar-thumb {
-  background-color: var(--st-border);
-  border-radius: 999px;
+  background-color: var(--border-color);
+  border-radius: var(--radius-full);
 }
 
 .markdown-rendered .copy-code-button {
-  font-family: var(--font-heading);
-  border-radius: 999px;
-  background-color: var(--st-surface);
-  color: var(--st-subtext);
+  font-family: var(--font-display);
+  border-radius: var(--radius-full);
+  background-color: var(--surface);
+  color: var(--text-subtle);
 }
 
 .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
-  background-color: var(--st-bg-alt);
-  border-left: 1px solid var(--st-border);
-  border-right: 1px solid var(--st-border);
+  background-color: var(--bg-alt);
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
   padding-inline: 1.5rem;
   font-size: 0.9rem;
   line-height: 1.6;
 }
 
 .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-begin {
-  border-top: 1px solid var(--st-border);
+  border-top: 1px solid var(--border-color);
   border-top-left-radius: 12px;
   border-top-right-radius: 12px;
   padding-top: 0.6rem;
 }
 
 .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-end {
-  border-bottom: 1px solid var(--st-border);
+  border-bottom: 1px solid var(--border-color);
   border-bottom-left-radius: 12px;
   border-bottom-right-radius: 12px;
   padding-bottom: 0.6rem;
@@ -64,16 +64,16 @@ body {
 .markdown-rendered :not(pre) > code,
 .markdown-source-view.mod-cm6 .cm-inline-code:not(.cm-formatting) {
   font-family: var(--font-monospace);
-  background-color: var(--st-surface);
-  color: var(--st-ink-soft);
+  background-color: var(--surface);
+  color: var(--text);
   padding: 0.1em 0.35em;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   font-size: 0.9em;
 }
 
 .markdown-source-view.mod-cm6 .cm-inline-code.cm-formatting {
-  background-color: var(--st-surface);
-  color: var(--st-subtext);
+  background-color: var(--surface);
+  color: var(--text-subtle);
 }
 
 .markdown-source-view.mod-cm6 .cm-formatting-code.cm-inline-code:first-child,

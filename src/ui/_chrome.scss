@@ -1,15 +1,15 @@
 body {
-  --ribbon-background: var(--st-bg-alt);
-  --ribbon-background-collapsed: var(--st-bg-alt);
-  --status-bar-background: var(--st-bg-alt);
-  --status-bar-text-color: var(--st-subtext);
+  --ribbon-background: var(--bg-alt);
+  --ribbon-background-collapsed: var(--bg-alt);
+  --status-bar-background: var(--bg-alt);
+  --status-bar-text-color: var(--text-subtle);
   --status-bar-font-size: 0.8em;
 }
 
 .workspace-ribbon.side-dock-ribbon .side-dock-actions,
 .workspace-ribbon.side-dock-ribbon .side-dock-settings {
   opacity: 0.45;
-  transition: opacity 0.25s ease;
+  transition: opacity var(--duration-base) var(--ease);
 }
 
 .workspace-ribbon.side-dock-ribbon:hover .side-dock-actions,
@@ -19,17 +19,17 @@ body {
 
 .side-dock-ribbon-action,
 .workspace-ribbon .clickable-icon {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .side-dock-ribbon-action:hover {
-  color: var(--st-accent);
-  background-color: rgba(var(--st-accent-rgb), 0.15);
+  color: var(--accent);
+  background-color: color-mix(in oklch, var(--accent) 15%, transparent);
 }
 
 .status-bar {
   opacity: 0.5;
-  transition: opacity 0.25s ease;
+  transition: opacity var(--duration-base) var(--ease);
   font-family: var(--font-interface);
 }
 
@@ -38,12 +38,12 @@ body {
 }
 
 .status-bar-item.mod-clickable {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .status-bar-item.mod-clickable:hover {
-  color: var(--st-accent);
-  background-color: rgba(var(--st-accent-rgb), 0.12);
+  color: var(--accent);
+  background-color: color-mix(in oklch, var(--accent) 12%, transparent);
 }
 
 .view-header {
@@ -51,11 +51,11 @@ body {
 }
 
 .view-header-title {
-  font-family: var(--font-heading);
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
 }
 
 .view-actions .clickable-icon,
 .view-header-nav-buttons .clickable-icon {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }

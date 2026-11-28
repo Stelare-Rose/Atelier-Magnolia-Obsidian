@@ -1,9 +1,7 @@
 body {
-  --st-line: var(--st-border);
-  --st-line-style: solid;
-  --st-line-width: 1px;
+  --border-color-style: solid;
   --tab-curve: 0px;
-  --tab-outline-color: var(--st-line);
+  --tab-outline-color: var(--border-color);
 }
 
 .workspace-tab-header-container,
@@ -12,7 +10,7 @@ body {
 .mod-sidedock .workspace-tab-container,
 .mod-sidedock .workspace-leaf,
 .mod-sidedock .workspace-leaf-content {
-  background-color: var(--st-bg-alt);
+  background-color: var(--bg-alt);
 }
 
 .mod-sidedock .workspace-tab-container,
@@ -24,7 +22,7 @@ body {
 }
 
 .workspace-tab-header-container {
-  border-bottom: var(--st-line-width) var(--st-line-style) var(--st-line);
+  border-bottom: var(--border-thin) solid var(--border-color);
 }
 
 .workspace-ribbon.mod-left {
@@ -36,7 +34,7 @@ body {
   position: absolute;
   inset: 0 0 auto 0;
   height: var(--header-height);
-  border-bottom: var(--st-line-width) var(--st-line-style) var(--st-line);
+  border-bottom: var(--border-thin) solid var(--border-color);
   pointer-events: none;
 }
 
@@ -45,13 +43,13 @@ body {
 }
 
 .mod-sidedock .workspace-tab-header {
-  border-radius: 999px;
+  border-radius: var(--radius-full);
 }
 
 .mod-root .workspace-tab-header.is-active {
-  border: var(--st-line-width) var(--st-line-style) var(--st-line);
+  border: var(--border-thin) solid var(--border-color);
   border-bottom: none;
-  margin-bottom: calc(var(--st-line-width) * -1);
+  margin-bottom: calc(var(--border-thin) * -1);
 }
 
 .mod-root .workspace-tab-header.is-active::before,
@@ -65,7 +63,7 @@ body.is-focused .workspace-tab-header-container,
 body.is-focused .titlebar,
 body.is-focused .workspace-ribbon.mod-left,
 .workspace-tabs.mod-active .workspace-tab-header-container {
-  background-color: var(--st-bg-alt);
+  background-color: var(--bg-alt);
 }
 
 .mod-root .workspace-tab-header-container {
@@ -77,7 +75,7 @@ body.is-focused .workspace-ribbon.mod-left,
   align-items: flex-end;
   margin-top: 6px;
   margin-left: 0;
-  margin-bottom: calc(var(--st-line-width) * -1);
+  margin-bottom: calc(var(--border-thin) * -1);
   padding-left: 0;
   padding-bottom: 0;
 }
@@ -90,7 +88,7 @@ body.is-focused .workspace-ribbon.mod-left,
 
 .mod-root .workspace-tab-header.is-active {
   margin-bottom: 0;
-  padding-bottom: var(--st-line-width);
+  padding-bottom: var(--border-thin);
 }
 
 .mod-root .workspace-tab-header:first-child {

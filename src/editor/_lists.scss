@@ -2,15 +2,15 @@ body {
   --list-indent: 1.75em;
   --list-spacing: 0.15em;
   --list-bullet-size: 0.32em;
-  --indentation-guide-color: rgba(var(--st-accent-rgb), 0.2);
-  --indentation-guide-color-active: rgba(var(--st-accent-rgb), 0.45);
+  --indentation-guide-color: color-mix(in oklch, var(--accent) 20%, transparent);
+  --indentation-guide-color-active: color-mix(in oklch, var(--accent) 45%, transparent);
   --indentation-guide-width: 1px;
 
   --checkbox-radius: 6px;
   --checkbox-size: 1.05em;
-  --checkbox-marker-color: var(--st-bg);
+  --checkbox-marker-color: var(--bg);
   --checklist-done-decoration: line-through;
-  --checklist-done-color: var(--st-subtext);
+  --checklist-done-color: var(--text-subtle);
 }
 
 .markdown-rendered li > :is(ul, ol, p) {
@@ -20,18 +20,18 @@ body {
 .markdown-rendered ol > li::marker,
 .markdown-source-view .cm-formatting-list-ol {
   color: var(--list-marker-color);
-  font-family: var(--font-heading);
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
 }
 
 .markdown-rendered .list-collapse-indicator,
 .markdown-source-view .cm-fold-indicator {
-  color: var(--st-subtext);
+  color: var(--text-subtle);
 }
 
 input[type="checkbox"] {
   border: 1.5px solid var(--checkbox-border-color);
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  transition: background-color var(--duration-fast) var(--ease), border-color var(--duration-fast) var(--ease);
 }
 
 input[type="checkbox"]:checked {
@@ -46,5 +46,5 @@ input[type="checkbox"]:checked {
 }
 
 .markdown-rendered .task-list-item.is-checked {
-  text-decoration-color: rgba(var(--ctp-text-rgb), 0.35);
+  text-decoration-color: color-mix(in oklch, var(--text) 35%, transparent);
 }

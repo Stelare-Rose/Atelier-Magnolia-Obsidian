@@ -1,0 +1,154 @@
+.theme-light,
+.theme-dark {
+  --color-base-00: var(--bg);
+  --color-base-05: var(--bg);
+  --color-base-10: var(--bg-alt);
+  --color-base-20: var(--bg-alt);
+  --color-base-25: var(--surface);
+  --color-base-30: var(--surface);
+  --color-base-35: var(--border-color);
+  --color-base-40: var(--border-color);
+  --color-base-50: var(--subtext-2);
+  --color-base-60: var(--subtext-2);
+  --color-base-70: var(--subtext-1);
+  --color-base-100: var(--text);
+
+  --color-red: var(--strawberry);
+  --color-red-rgb: var(--strawberry-rgb);
+  --color-orange: var(--orange);
+  --color-orange-rgb: var(--orange-rgb);
+  --color-yellow: var(--lemon);
+  --color-yellow-rgb: var(--lemon-rgb);
+  --color-green: var(--leaf);
+  --color-green-rgb: var(--leaf-rgb);
+  --color-cyan: var(--sky);
+  --color-cyan-rgb: var(--sky-rgb);
+  --color-blue: var(--blueberry);
+  --color-blue-rgb: var(--blueberry-rgb);
+  --color-purple: var(--plum);
+  --color-purple-rgb: var(--plum-rgb);
+  --color-pink: var(--pink);
+  --color-pink-rgb: var(--pink-rgb);
+
+  --color-accent: var(--accent);
+  --color-accent-1: color-mix(in oklch, var(--accent) 85%, var(--highlight));
+  --color-accent-2: color-mix(in oklch, var(--accent) 70%, var(--highlight));
+
+  --background-primary: var(--bg);
+  --background-primary-alt: var(--bg-alt);
+  --background-secondary: var(--bg-alt);
+  --background-secondary-alt: var(--surface);
+  --background-modifier-border: var(--border-color);
+  --background-modifier-border-hover: color-mix(in oklch, var(--border-color) 70%, var(--text-subtle));
+  --background-modifier-border-focus: color-mix(in oklch, var(--border-color) 70%, var(--text-subtle));
+  --background-modifier-hover: color-mix(in oklch, var(--text) 6%, transparent);
+  --background-modifier-active-hover: color-mix(in oklch, var(--accent) 15%, transparent);
+  --background-modifier-form-field: var(--bg);
+  --background-modifier-error: var(--error);
+  --background-modifier-success: var(--success);
+
+  --text-normal: var(--text);
+  --text-muted: var(--subtext-1);
+  --text-faint: var(--subtext-2);
+  --text-on-accent: var(--bg);
+  --text-accent: var(--accent);
+  --text-accent-hover: var(--color-accent-1);
+  --text-error: var(--error);
+  --text-success: var(--success);
+  --text-warning: var(--warning);
+  --text-selection: color-mix(in oklch, var(--pink) 40%, transparent);
+  --text-highlight-bg: color-mix(in oklch, var(--lemon) 40%, transparent);
+  --text-highlight-bg-active: color-mix(in oklch, var(--orange) 40%, transparent);
+
+  --interactive-normal: var(--bg-alt);
+  --interactive-hover: var(--surface);
+  --interactive-accent: var(--accent);
+  --interactive-accent-hover: var(--color-accent-1);
+
+  --bold-color: var(--highlight);
+  --italic-color: var(--subtext-1);
+
+  --h1-color: var(--accent);
+  --h2-color: color-mix(in oklch, var(--orange) 85%, var(--highlight));
+  --h3-color: color-mix(in oklch, var(--lemon) 75%, var(--highlight));
+  --h4-color: color-mix(in oklch, var(--leaf) 80%, var(--highlight));
+  --h5-color: color-mix(in oklch, var(--sky) 80%, var(--highlight));
+  --h6-color: var(--plum);
+
+  --link-color: var(--accent);
+  --link-color-hover: var(--color-accent-1);
+  --link-unresolved-color: var(--subtext-2);
+  --link-unresolved-opacity: 0.8;
+  --link-unresolved-decoration-color: color-mix(in oklch, var(--accent) 40%, transparent);
+  --link-external-color: var(--blueberry);
+  --link-external-color-hover: var(--grape);
+
+  --code-background: var(--bg-alt);
+  --code-normal: var(--text);
+  --code-comment: var(--subtext-2);
+  --code-function: color-mix(in oklch, var(--blueberry) 80%, var(--highlight));
+  --code-important: var(--orange);
+  --code-keyword: var(--plum);
+  --code-operator: var(--strawberry);
+  --code-property: color-mix(in oklch, var(--sky) 80%, var(--highlight));
+  --code-punctuation: var(--subtext-1);
+  --code-string: color-mix(in oklch, var(--leaf) 80%, var(--highlight));
+  --code-tag: var(--strawberry);
+  --code-value: var(--orange);
+
+  --blockquote-border-color: var(--lilac);
+  --hr-color: var(--border-color);
+  --checkbox-color: var(--success);
+  --checkbox-color-hover: color-mix(in oklch, var(--success) 85%, var(--highlight));
+  --checkbox-border-color: var(--border-color);
+  --checkbox-border-color-hover: var(--subtext-2);
+  --list-marker-color: var(--lilac);
+  --list-marker-color-hover: var(--accent);
+  --table-border-color: var(--border-color);
+  --table-header-background: var(--bg-alt);
+  --table-row-alt-background: color-mix(in oklch, var(--text) 2%, transparent);
+
+  --callout-default: var(--blueberry-rgb);
+  --callout-info: var(--sky-rgb);
+  --callout-summary: var(--mint-rgb);
+  --callout-todo: var(--blueberry-rgb);
+  --callout-tip: var(--mint-rgb);
+  --callout-success: var(--leaf-rgb);
+  --callout-question: var(--orange-rgb);
+  --callout-warning: var(--orange-rgb);
+  --callout-fail: var(--strawberry-rgb);
+  --callout-error: var(--strawberry-rgb);
+  --callout-bug: var(--strawberry-rgb);
+  --callout-example: var(--plum-rgb);
+  --callout-quote: var(--lilac-rgb);
+
+  --graph-node: var(--subtext-2);
+  --graph-node-tag: var(--leaf);
+  --graph-node-attachment: var(--blueberry);
+
+  --nav-item-color: var(--subtext-1);
+  --nav-item-color-hover: var(--text);
+  --nav-item-color-active: var(--highlight);
+
+  --tab-text-color: var(--subtext-2);
+  --tab-text-color-focused: var(--subtext-1);
+  --tab-text-color-focused-active: var(--text);
+  --titlebar-background: var(--bg-alt);
+  --titlebar-background-focused: var(--bg-alt);
+  --scrollbar-thumb-bg: color-mix(in oklch, var(--text) 15%, transparent);
+  --scrollbar-active-thumb-bg: color-mix(in oklch, var(--text) 25%, transparent);
+  --scrollbar-bg: transparent;
+  --divider-color: var(--border-color);
+}
+
+.theme-light {
+  --accent-h: 0;
+  --accent-s: 45%;
+  --accent-l: 66%;
+}
+
+.theme-dark {
+  --accent-h: 338;
+  --accent-s: 61%;
+  --accent-l: 82%;
+}

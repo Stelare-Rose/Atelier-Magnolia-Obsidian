@@ -1,0 +1,95 @@
+body {
+  --font-text-theme: var(--font-body);
+  --font-interface-theme: var(--font-body);
+  --font-monospace-theme: var(--font-mono);
+
+  --font-text-size: 16px;
+  --font-normal: var(--weight-regular);
+  --font-medium: var(--weight-medium);
+  --font-semibold: var(--weight-semibold);
+  --font-bold: 800;
+  --bold-weight: 800;
+
+  --line-height-normal: var(--leading-body);
+  --line-height-tight: var(--leading-heading);
+  --file-line-width: var(--measure);
+  --p-spacing: var(--space-4);
+
+  --h1-font: var(--font-display);
+  --h2-font: var(--font-display);
+  --h3-font: var(--font-display);
+  --h4-font: var(--font-display);
+  --h5-font: var(--font-display);
+  --h6-font: var(--font-display);
+
+  --h1-size: var(--text-3xl);
+  --h2-size: var(--text-2xl);
+  --h3-size: var(--text-xl);
+  --h4-size: var(--text-lg);
+  --h5-size: var(--text-base);
+  --h6-size: var(--text-sm);
+
+  --h1-weight: var(--weight-medium);
+  --h2-weight: var(--weight-medium);
+  --h3-weight: var(--weight-medium);
+  --h4-weight: var(--weight-medium);
+  --h5-weight: var(--weight-medium);
+  --h6-weight: var(--weight-medium);
+
+  --h1-line-height: var(--leading-heading);
+  --h2-line-height: var(--leading-heading);
+  --h3-line-height: var(--leading-heading);
+  --h4-line-height: var(--leading-heading);
+  --h5-line-height: var(--leading-heading);
+  --h6-line-height: var(--leading-heading);
+
+  --heading-spacing: 1.6em;
+
+  --inline-title-font: var(--font-display);
+  --inline-title-size: var(--text-3xl);
+  --inline-title-weight: var(--weight-medium);
+  --inline-title-line-height: var(--leading-heading);
+  --inline-title-color: var(--text);
+
+  --code-size: 0.88em;
+}
+
+.markdown-rendered,
+.markdown-source-view {
+  font-feature-settings: 'kern' 1;
+}
+
+.markdown-rendered :is(h1, h2, h3, h4, h5, h6),
+.markdown-source-view .cm-header,
+.inline-title {
+  letter-spacing: -0.01em;
+}
+
+.markdown-rendered h6,
+.markdown-source-view .HyperMD-header-6 {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.markdown-rendered code,
+.markdown-source-view .cm-inline-code,
+.markdown-rendered pre code,
+.HyperMD-codeblock {
+  font-feature-settings: 'calt' 1, 'liga' 1, 'ss01' 1, 'ss02' 1, 'ss03' 1, 'ss04' 1, 'ss05' 1, 'ss06' 1, 'ss07' 1, 'ss08' 1;
+}
+
+.markdown-rendered pre,
+.HyperMD-codeblock {
+  line-height: 1.55;
+}
+
+.markdown-rendered strong,
+.cm-strong {
+  font-weight: var(--bold-weight);
+}
+
+.nav-file-title,
+.nav-folder-title,
+.workspace-tab-header-inner-title {
+  font-weight: var(--weight-semibold);
+}

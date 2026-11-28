@@ -1,15 +1,15 @@
 body {
   --table-border-width: 1px;
-  --table-border-color: var(--st-border);
+  --table-border-color: var(--border-color);
   --table-header-border-width: 1px;
-  --table-header-border-color: var(--st-border);
+  --table-header-border-color: var(--border-color);
   --table-header-weight: 500;
-  --table-header-font: var(--font-heading);
+  --table-header-font: var(--font-display);
   --table-header-background: transparent;
   --table-header-background-hover: transparent;
   --table-cell-padding: 0.3rem 0.6rem;
-  --table-header-color: var(--st-ink-dim);
-  --st-table-divider: 1px dashed var(--st-border);
+  --table-header-color: var(--text-muted);
+  --table-divider: 1px dashed var(--border-color);
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) table {
@@ -17,19 +17,19 @@ body {
   line-height: 1.5;
   border-collapse: separate;
   border-spacing: 0;
-  border: 1px solid var(--st-border);
-  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) :is(th, td) {
   border: none !important;
-  border-bottom: var(--st-table-divider) !important;
+  border-bottom: var(--table-divider) !important;
   padding: var(--table-cell-padding);
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) :is(th, td) + :is(th, td) {
-  border-left: var(--st-table-divider) !important;
+  border-left: var(--table-divider) !important;
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) tbody tr:last-child td {
@@ -37,14 +37,14 @@ body {
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) th {
-  font-family: var(--font-heading);
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
   letter-spacing: -0.01em;
-  color: var(--st-ink-dim);
-  background-color: color-mix(in srgb, var(--st-accent) 6%, transparent);
+  color: var(--text-muted);
+  background-color: color-mix(in srgb, var(--accent) 6%, transparent);
   text-align: left;
 }
 
 :is(.markdown-rendered, .markdown-source-view .cm-table-widget) tbody tr:nth-child(even) {
-  background-color: rgba(var(--ctp-text-rgb), 0.025);
+  background-color: color-mix(in oklch, var(--text) 2.5%, transparent);
 }

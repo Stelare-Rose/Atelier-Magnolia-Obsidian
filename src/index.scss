@@ -1,5 +1,5 @@
-@use 'base/variables-light';
-@use 'base/variables-dark';
+@use 'base/tokens';
+@use 'base/obsidian';
 @use 'base/typography';
 @use 'editor/links';
 @use 'editor/code';
@@ -11,9 +11,10 @@
 @use 'editor/misc';
 @use 'ui/tabs';
 @use 'ui/sidebar';
+@use 'ui/folders';
+@use 'ui/topbar';
 @use 'ui/chrome';
 @use 'ui/modals';
 @use 'ui/scrollbars';
 @use 'ui/transitions';
-@use 'ui/topbar';
-@use 'ui/folders';
+@use 'ui/graph';

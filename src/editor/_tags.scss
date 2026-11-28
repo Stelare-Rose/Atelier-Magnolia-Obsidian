@@ -1,12 +1,12 @@
 body {
-  --tag-color: var(--st-accent);
-  --tag-color-hover: var(--st-accent);
-  --tag-background: color-mix(in srgb, var(--st-accent) 10%, transparent);
-  --tag-background-hover: color-mix(in srgb, var(--st-accent) 18%, transparent);
+  --tag-color: var(--accent);
+  --tag-color-hover: var(--accent);
+  --tag-background: color-mix(in srgb, var(--accent) 10%, transparent);
+  --tag-background-hover: color-mix(in srgb, var(--accent) 18%, transparent);
   --tag-border-width: 1px;
-  --tag-border-color: var(--st-accent);
-  --tag-border-color-hover: var(--st-accent);
-  --tag-radius: 999px;
+  --tag-border-color: var(--accent);
+  --tag-border-color-hover: var(--accent);
+  --tag-radius: var(--radius-full);
   --tag-padding-x: 0.75em;
   --tag-padding-y: 0.2em;
   --tag-size: 0.85em;
@@ -14,12 +14,12 @@ body {
 }
 
 .theme-light {
-  --tag-color: color-mix(in srgb, var(--st-accent) 80%, black);
-  --tag-color-hover: color-mix(in srgb, var(--st-accent) 70%, black);
+  --tag-color: color-mix(in srgb, var(--accent) 80%, black);
+  --tag-color-hover: color-mix(in srgb, var(--accent) 70%, black);
 }
 
 a.tag {
-  font-family: var(--font-heading);
+  font-family: var(--font-display);
   font-style: normal;
   line-height: 1.4;
   white-space: nowrap;
@@ -27,7 +27,7 @@ a.tag {
 }
 
 .markdown-source-view.mod-cm6 .cm-hashtag {
-  font-family: var(--font-heading);
+  font-family: var(--font-display);
   font-style: normal;
   font-weight: var(--tag-weight);
   font-size: var(--tag-size);
@@ -40,7 +40,7 @@ a.tag {
 
 .markdown-source-view.mod-cm6 .cm-hashtag-begin {
   border-left: 1px dashed var(--tag-border-color);
-  border-radius: 999px 0 0 999px;
+  border-radius: var(--radius-full) 0 0 999px;
   padding-left: var(--tag-padding-x);
 }
 
