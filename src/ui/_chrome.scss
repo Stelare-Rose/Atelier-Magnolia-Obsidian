@@ -50,7 +50,7 @@ body {
   border-bottom: none;
 }
 
-.view-header-title .view-header-breadcrumb {
+.view-header-breadcrumb-separator, .view-header-title, .view-header-title-parent {
   font-family: var(--font-display);
   font-weight: var(--weight-medium);
 }
