@@ -1,0 +1,21 @@
+{
+  "name": "atelier-magnolia-obsidian",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "sass src/index.scss theme.css --no-source-map",
+    "dev": "sass src/index.scss theme.css --no-source-map --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://git.starrytea.cc/Stelare-Rose/Atelier-Magnolia-Obsidian.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
