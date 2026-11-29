@@ -17,6 +17,7 @@
         name = "Atelier-Magnolia";
         packages = with pkgs; [
           dart-sass
+          nodejs
         ];
         shellHook = "tmux -L ${name} new-session -A -s ${name}";
       };
