@@ -80,7 +80,7 @@
   --text-muted: var(--subtext-1);
   --text-subtle: var(--subtext-2);
   --font-display: 'Fredoka Variable', 'Fredoka', ui-rounded, sans-serif;
-  --font-body: 'Nunito Variable', 'Nunito', ui-rounded, sans-serif;
+  --font-body: 'Sniglet', ui-rounded, sans-serif;
   --font-mono: 'MonaspiceNe Nerd Font Mono', 'Monaspace Neon', monospace;
   --weight-regular: 400;
   --weight-medium: 500;
@@ -284,8 +284,8 @@ body {
   --font-normal: var(--weight-regular);
   --font-medium: var(--weight-medium);
   --font-semibold: var(--weight-semibold);
-  --font-bold: 800;
-  --bold-weight: 800;
+  --font-bold: 600;
+  --bold-weight: 600;
   --line-height-normal: var(--leading-body);
   --line-height-tight: var(--leading-heading);
   --file-line-width: var(--measure);
