@@ -36,6 +36,7 @@ body {
 
 .nav-file-title.is-active .nav-file-title-content,
 .tree-item-self.is-active .tree-item-inner {
+  font-family: var(--font-display);
   font-weight: var(--nav-item-weight-active);
 }
 

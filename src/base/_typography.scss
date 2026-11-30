@@ -83,13 +83,20 @@ body {
   line-height: 1.55;
 }
 
+strong,
+b,
 .markdown-rendered strong,
 .cm-strong {
+  font-family: var(--font-display);
   font-weight: var(--bold-weight);
 }
 
-.nav-file-title,
+.nav-file-title {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+}
 .nav-folder-title,
 .workspace-tab-header-inner-title {
+  font-family: var(--font-display);
   font-weight: var(--weight-semibold);
 }

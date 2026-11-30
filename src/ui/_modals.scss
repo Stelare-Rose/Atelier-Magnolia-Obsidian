@@ -80,8 +80,9 @@ body {
 }
 
 .suggestion-highlight {
+  font-family: var(--font-display);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .popover.hover-popover {
@@ -137,4 +138,9 @@ textarea {
 
 .checkbox-container.is-enabled {
   background-color: var(--accent);
+}
+
+.setting-item-name {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
 }

@@ -352,14 +352,22 @@ body {
   line-height: 1.55;
 }
 
+strong,
+b,
 .markdown-rendered strong,
 .cm-strong {
+  font-family: var(--font-display);
   font-weight: var(--bold-weight);
 }
 
-.nav-file-title,
+.nav-file-title {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+}
+
 .nav-folder-title,
 .workspace-tab-header-inner-title {
+  font-family: var(--font-display);
   font-weight: var(--weight-semibold);
 }
 
@@ -895,6 +903,7 @@ body {
 
 .nav-file-title.is-active .nav-file-title-content,
 .tree-item-self.is-active .tree-item-inner {
+  font-family: var(--font-display);
   font-weight: var(--nav-item-weight-active);
 }
 
@@ -1349,8 +1358,9 @@ body {
 }
 
 .suggestion-highlight {
+  font-family: var(--font-display);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .popover.hover-popover {
@@ -1406,6 +1416,11 @@ textarea {
 
 .checkbox-container.is-enabled {
   background-color: var(--accent);
+}
+
+.setting-item-name {
+  font-family: var(--font-display);
+  font-weight: var(--weight-semibold);
 }
 
 body:not(.native-scrollbars) ::-webkit-scrollbar {
